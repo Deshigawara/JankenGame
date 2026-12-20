@@ -608,7 +608,7 @@ MonoBehaviour:
     m_HorizontalOverflow: 0
     m_VerticalOverflow: 0
     m_LineSpacing: 1
-  m_Text: Button
+  m_Text: "\u52DD\u3061\u65700"
 --- !u!1 &668815227
 GameObject:
   m_ObjectHideFlags: 0
@@ -1261,7 +1261,7 @@ MonoBehaviour:
     m_HorizontalOverflow: 0
     m_VerticalOverflow: 0
     m_LineSpacing: 1
-  m_Text: Button
+  m_Text: "\u3042\u3044\u3053\u65700"
 --- !u!1 &1301935626
 GameObject:
   m_ObjectHideFlags: 0
@@ -1300,6 +1300,7 @@ MonoBehaviour:
   RockSprite: {fileID: 1331001846060631999, guid: 1a0167b91e0a993468f7a8cfe65010b2, type: 3}
   PaperSprite: {fileID: -7801940739479935743, guid: c2efd10edbf0d5f4cb948a87a115cb43, type: 3}
   ScissorsSprite: {fileID: -2541574735647601805, guid: 311634348163b184f89a38d4c87e233e, type: 3}
+  battleList: 
 --- !u!4 &1301935628
 Transform:
   m_ObjectHideFlags: 0
@@ -1842,7 +1843,7 @@ MonoBehaviour:
     m_HorizontalOverflow: 0
     m_VerticalOverflow: 0
     m_LineSpacing: 1
-  m_Text: Button
+  m_Text: "\u8CA0\u3051\u65700"
 --- !u!222 &1725688950
 CanvasRenderer:
   m_ObjectHideFlags: 0
